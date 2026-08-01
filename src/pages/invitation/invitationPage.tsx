@@ -1,14 +1,14 @@
 import React from "react"
 import styles from "./invitationPage.module.css"
-import { useState, useEffect } from 'react'
+import { useEffect } from 'react'
 
 const InvitationPage = () => {
-    const [audioPlayed, setAudioPlayed] = useState(false)
 
     useEffect(() => {
         const audio = document.getElementById('background-music') as HTMLAudioElement
         if (audio) {
             audio.volume = 0.3
+            
         }
     }, [])
 
@@ -16,7 +16,7 @@ const InvitationPage = () => {
         const audio = document.getElementById('background-music') as HTMLAudioElement
         if (audio && audio.paused) {
             audio.play()
-            setAudioPlayed(true)
+            
         }
     }
 
