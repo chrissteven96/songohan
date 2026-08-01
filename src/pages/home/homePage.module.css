@@ -1,0 +1,78 @@
+.container {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.7)), url('/fondo.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.heroImage {
+    margin: 0 -8%;
+    width: 100%;
+    max-width: 400px;
+}
+
+.hero {
+    display: flex;
+    flex-direction: row;
+    
+    align-items: center;
+    justify-content: center;
+    margin-bottom: -5rem;
+    z-index: 10;
+}
+
+.container h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #fa9d12 !important;
+}
+
+.sobre {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+.container h3 {
+    text-align: center;
+    text-transform: uppercase;
+    color: #925c0c;
+}
+.sobre img {
+    width: 100%;
+    max-width: 800px;
+}
+
+@media (max-width: 600px) {
+  .sobre img {
+    max-width: 100%;
+  }
+
+  .container h1 {
+    font-size: 2rem;
+  }
+  
+  .container h3 {
+    font-size: 1rem;
+    
+  }
+  
+  .sobre {
+    flex-direction: column;
+  }
+  
+.heroImage {
+    max-width: 50%;
+    height: auto;
+}
+
+}
